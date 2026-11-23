@@ -5,7 +5,7 @@
 
 <br/>
 
-<h2>Project Manager</h2>
+<h2>Dev And Manage</h2>
 
 <p>
 Passionate about building software, developing Minecraft systems,
