@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:292929,100:050505&height=260&section=header&text=Hi,%20I'm%20Pooya&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=BRAND%20%7C%20PKDEV%20DEVELOPER&descSize=17&descAlignY=63&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:292929,100:050505&height=260&section=header&text=Hi,%20I'm%20Pooya&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=Resurect%20%7C%20Brand%20PKDEV&descSize=17&descAlignY=63&animation=fadeIn" width="100%" />
 
 <br/>
 
