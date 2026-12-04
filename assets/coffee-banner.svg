@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="360" viewBox="0 0 1200 360">
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#090d0a"/>
+    <stop offset=".55" stop-color="#17140f"/>
+    <stop offset="1" stop-color="#050806"/>
+  </linearGradient>
+
+  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#b6f2a0"/>
+    <stop offset="1" stop-color="#35b86b"/>
+  </linearGradient>
+
+  <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#34352d"/>
+    <stop offset="1" stop-color="#111510"/>
+  </linearGradient>
+
+  <radialGradient id="glow">
+    <stop offset="0" stop-color="#3ad879" stop-opacity=".25"/>
+    <stop offset="1" stop-color="#3ad879" stop-opacity="0"/>
+  </radialGradient>
+
+  <filter id="blur">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+</defs>
+
+<!-- Background -->
+<rect width="1200" height="360" rx="26" fill="url(#bg)"/>
+
+<ellipse cx="920" cy="300" rx="310" ry="90"
+         fill="url(#glow)" filter="url(#blur)"/>
+
+<!-- Cafe shelves -->
+<g opacity=".35" stroke="#8a7651" fill="none">
+  <path d="M40 70H420M40 130H420M40 190H420"/>
+  <path d="M55 40V230M210 40V230M380 40V230"/>
+</g>
+
+<!-- Code bars -->
+<g fill="#46d879" opacity=".38">
+  <rect x="75" y="244" width="9" height="25" rx="3"/>
+  <rect x="93" y="226" width="9" height="43" rx="3"/>
+  <rect x="111" y="236" width="9" height="33" rx="3"/>
+  <rect x="129" y="208" width="9" height="61" rx="3"/>
+  <rect x="147" y="230" width="9" height="39" rx="3"/>
+  <rect x="165" y="216" width="9" height="53" rx="3"/>
+</g>
+
+<!-- Main title -->
+<text x="72" y="105"
+      fill="#dce8d8"
+      font-family="Arial, sans-serif"
+      font-size="25"
+      letter-spacing="5">
+  MINECRAFT DEVELOPER
+</text>
+
+<text x="68" y="178"
+      fill="url(#green)"
+      font-family="Arial, sans-serif"
+      font-size="76"
+      font-weight="700">
+  Resurect
+</text>
+
+<path d="M73 198H475"
+      stroke="#55d982"
+      stroke-width="3"/>
+
+<text x="74" y="238"
+      fill="#d0d5cc"
+      font-family="Arial, sans-serif"
+      font-size="23">
+  Building systems. Brewing ideas.
+</text>
+
+<!-- Table -->
+<path d="M0 285H1200" stroke="#526b42" stroke-opacity=".45"/>
+<path d="M0 286 Q220 250 430 285 T850 280 T1200 270 V360 H0Z"
+      fill="#080b08"/>
+
+<!-- Saucer -->
+<ellipse cx="900" cy="296" rx="178" ry="24" fill="#020403"/>
+<ellipse cx="900" cy="286" rx="165" ry="20" fill="#796044"/>
+<ellipse cx="900" cy="281" rx="153" ry="14" fill="#d0b48a"/>
+
+<!-- Coffee cup -->
+<path d="M805 166 Q805 150 824 150 H968 Q987 150 987 168
+         L974 265 Q970 282 950 282 H841 Q821 282 817 263Z"
+      fill="url(#cup)" stroke="#a68a60" stroke-width="3"/>
+
+<!-- Handle -->
+<path d="M985 178 Q1068 166 1061 221 Q1057 260 978 251"
+      fill="none" stroke="#a68a60" stroke-width="15"/>
+
+<path d="M985 185 Q1040 179 1038 220 Q1034 244 981 240"
+      fill="none" stroke="#161b15" stroke-width="8"/>
+
+<!-- Coffee -->
+<ellipse cx="896" cy="160" rx="72" ry="12" fill="#bd9a69"/>
+<ellipse cx="896" cy="160" rx="62" ry="8" fill="#352216"/>
+
+<!-- Cup logo -->
+<circle cx="896" cy="214" r="27"
+        fill="#18251a" stroke="#6f9e62" stroke-width="2"/>
+
+<path d="M883 204l13-8 13 8-3 17h-20z"
+      fill="none" stroke="#8be29a" stroke-width="3"/>
+
+<!-- Animated coffee steam -->
+<g fill="none" stroke="#e9e2d2"
+   stroke-width="5" stroke-linecap="round">
+
+  <path d="M858 143 C832 118 883 106 858 78 C842 60 858 48 870 34"
+        opacity="0">
+    <animate attributeName="opacity"
+             values="0;.75;.15;0"
+             dur="3.2s" repeatCount="indefinite"/>
+    <animateTransform attributeName="transform"
+             type="translate"
+             values="0 18;0 -16;0 -32"
+             dur="3.2s" repeatCount="indefinite"/>
+  </path>
+
+  <path d="M900 143 C879 117 926 102 901 74 C887 58 901 44 914 27"
+        opacity="0">
+    <animate attributeName="opacity"
+             values="0;.65;.1;0"
+             dur="3.8s" begin=".7s"
+             repeatCount="indefinite"/>
+    <animateTransform attributeName="transform"
+             type="translate"
+             values="0 22;0 -12;0 -30"
+             dur="3.8s" begin=".7s"
+             repeatCount="indefinite"/>
+  </path>
+
+  <path d="M940 143 C917 119 964 105 940 81 C927 67 939 53 951 42"
+        opacity="0">
+    <animate attributeName="opacity"
+             values="0;.6;.12;0"
+             dur="3.5s" begin="1.3s"
+             repeatCount="indefinite"/>
+    <animateTransform attributeName="transform"
+             type="translate"
+             values="0 20;0 -12;0 -28"
+             dur="3.5s" begin="1.3s"
+             repeatCount="indefinite"/>
+  </path>
+
+</g>
+
+<!-- Border -->
+<rect x="1.5" y="1.5"
+      width="1197" height="357"
+      rx="25"
+      fill="none"
+      stroke="#6e9e59"
+      stroke-opacity=".65"
+      stroke-width="3"/>
+
+</svg>
