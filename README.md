@@ -1,68 +1,37 @@
 <div align="center">
+  <img src="./assets/coffee-banner.svg" alt="Resurect Coffee & Code" width="100%">
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:292929,100:050505&height=260&section=header&text=Hi,%20I'm%20Pooya&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=Resurect%20%7C%20Brand%20PKDEV&descSize=17&descAlignY=63&animation=fadeIn" width="100%" />
+---
 
-<br/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Agbalumo&size=50&duration=1000&pause=1000&color=55D982&vCenter=true&repeat=false&width=435&height=80&lines=About+me)]()
 
-<h2></h2>
+Hi, my name is **Resurect**!
 
-<p>
-Passionate about building software, developing Minecraft systems,
-and creating unique digital experiences.
-</p>
+I'm a passionate Minecraft developer with over 5 years of experience in software development, Minecraft plugin development, and server customization.
 
-<br/>
+I enjoy building useful platforms, developing custom systems, and creating projects with a focus on quality and user experience.
 
-<h2>Languages & Technologies</h2>
+Some of my public projects include:
 
-<img src="https://skillicons.dev/icons?i=java,js,ts,php,html,css,c,react,nextjs,nodejs,mysql,mongodb,docker,linux,git&perline=5&theme=dark" />
+* **[MINEDEX](https://github.com/resurect63/minedex)** – a Minecraft Java server directory.
+* **[StaffOS](https://github.com/resurect63/StaffOS)** – a staff management platform for Minecraft server teams.
+* **[Imperial Launcher](https://github.com/resurect63/Imperial-Launcher)** – a custom Minecraft Java launcher.
+* **[AstaraAC](https://github.com/resurect63/AstaraAC-Website)** – an anti-cheat project.
+* **[NodeDrop](https://github.com/resurect63/NodeDrop)** – a file-sharing platform for uploading and sharing files.
 
-<br/><br/>
+You can find my latest work and projects on [GitHub](https://github.com/resurect63).
 
-<h2>GitHub Statistics</h2>
+<br>
 
-<a href="https://github.com/resurect63">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=resurect63&show_icons=true&count_private=true&hide_border=true&bg_color=080808&title_color=FFFFFF&icon_color=AAAAAA&text_color=BBBBBB&ring_color=FFFFFF" />
-</a>
+<div align="center">
 
-<a href="https://github.com/resurect63">
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=resurect63&layout=compact&hide_border=true&bg_color=080808&title_color=FFFFFF&text_color=BBBBBB" />
-</a>
+  <img src="https://komarev.com/ghpvc/?username=resurect63&color=55D982&style=for-the-badge" alt="Profile Views">
 
-<br/><br/>
-
-<a href="https://github.com/resurect63">
-<img src="https://streak-stats.demolab.com?user=resurect63&theme=transparent&hide_border=true&background=080808&ring=FFFFFF&fire=AAAAAA&currStreakLabel=FFFFFF&sideLabels=BBBBBB&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777777" width="65%" />
-</a>
-
-<br/><br/>
-
-<h2>Contribution Activity</h2>
-
-<a href="https://github.com/resurect63">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=resurect63&bg_color=080808&color=BBBBBB&line=FFFFFF&point=FFFFFF&area=true&area_color=333333&hide_border=true" width="100%" />
-</a>
-
-<br/><br/>
-
-<h2>Find Me Around The Web</h2>
-
-<a href="https://github.com/resurect63">
-<img src="https://img.shields.io/badge/GitHub-RESURECT-181818?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://t.me/Resurect63">
-<img src="https://img.shields.io/badge/Telegram-Resurect63-181818?style=for-the-badge&logo=telegram&logoColor=white" />
-</a>
-
-<img src="https://img.shields.io/badge/Discord-.Resurect.-181818?style=for-the-badge&logo=discord&logoColor=white" />
-
-<a href="mailto:resurect@resurect.dev">
-<img src="https://img.shields.io/badge/Email-Contact%20Me-181818?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:292929,100:050505&height=130&section=footer&text=CREATE%20%E2%80%A2%20BUILD%20%E2%80%A2%20EVOLVE&fontColor=FFFFFF&fontSize=17" width="100%" />
+  <a href="https://github.com/resurect63">
+    <img src="https://img.shields.io/badge/GitHub-Resurect-55D982?style=for-the-badge&logo=github&logoColor=111111" alt="GitHub">
+  </a>
 
 </div>
+
+<br>
