@@ -1,49 +1,31 @@
 <div align="center">
-  <img src="./assets/resurect-banner.png"
-       width="100%"
-       alt="Resurect">
+  <img src="./assets/profile-banner.png" width="100%" alt="Profile Banner">
+</div>---
 
-  <br>
-</div>
+<div align="center">""Typing SVG" (https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=2500&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=435&height=55&lines=About+Me)" (https://github.com/resurect63)
 
----
+</div>I'm a Project Manager and Full Stack Developer with 5+ years of experience in software development and Minecraft-related projects.
 
-<div align="center">
+I focus on building custom applications, managing projects, and developing reliable systems with attention to quality, performance, and user experience.
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=32&duration=2000&pause=1000&color=FFFFFF&center=true&vCenter=true&repeat=false&width=435&height=60&lines=About+Me)](https://github.com/resurect63)
+Projects
 
-</div>
+- "MINEDEX" (https://github.com/resurect63/minedex) — Minecraft Java server directory.
+- "StaffOS" (https://github.com/resurect63/StaffOS) — Staff management platform.
+- "Imperial Launcher" (https://github.com/resurect63/Imperial-Launcher) — Custom Minecraft Java launcher.
+- "AstaraAC" (https://github.com/resurect63/AstaraAC-Website) — Anti-cheat project.
+- "NodeDrop" (https://github.com/resurect63/NodeDrop) — File sharing platform.
 
-Hi, my name is **Resurect**!
+Languages & Technologies
 
-I'm a Project Manager and Full Stack Developer with over 5 years of experience in software development and Minecraft-related projects.
+<!-- Add your programming languages and technologies here -->---
 
-I enjoy building custom systems, developing applications, managing projects, and creating solutions with a focus on quality and performance.
+<div align="center"><img src="https://komarev.com/ghpvc/?username=resurect63&color=633B83&style=flat-square&label=PROFILE+VIEWS"><br><br>
 
-Some of my public projects include:
+<a href="https://github.com/resurect63">GitHub Profile</a>
 
-* **[MINEDEX](https://github.com/resurect63/minedex)** – A Minecraft Java server directory.
-* **[StaffOS](https://github.com/resurect63/StaffOS)** – A staff management platform.
-* **[Imperial Launcher](https://github.com/resurect63/Imperial-Launcher)** – A custom Minecraft Java launcher.
-* **[AstaraAC](https://github.com/resurect63/AstaraAC-Website)** – An anti-cheat project.
-* **[NodeDrop](https://github.com/resurect63/NodeDrop)** – A file sharing platform.
+<br><br>
 
-You can find my latest work and projects on [GitHub](https://github.com/resurect63).
+<sub>PROJECT MANAGER · FULL STACK DEVELOPER</sub>
 
-<br>
-
-<div align="center">
-
-  <img src="https://komarev.com/ghpvc/?username=resurect63&color=808080&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views">
-
-  <a href="https://github.com/resurect63">
-    <img src="https://img.shields.io/badge/GitHub-Resurect-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-
-</div>
-
-<br>
-
-<div align="center">
-  <sub>PROJECT MANAGER · FULL STACK DEVELOPER</sub>
 </div>
