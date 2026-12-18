@@ -1,40 +1,56 @@
-<div align="center">
 
-  <img src="https://img.shields.io/badge/Project%20Manager-633B83?style=for-the-badge&labelColor=E52B48">
-  <img src="https://img.shields.io/badge/Software%20Developer-D83E9D?style=for-the-badge&labelColor=633B83">
-  <img src="https://img.shields.io/badge/Minecraft%20Developer-39C9D8?style=for-the-badge&labelColor=D83E9D">
-
-  <br><br>
-
-  <sub>Building digital experiences, custom applications and powerful tools.</sub>
-
+<div align="left">
+  <img src="https://img.shields.io/badge/-E74C3C?style=flat-square">
+  <img src="https://img.shields.io/badge/-F1C40F?style=flat-square">
+  <img src="https://img.shields.io/badge/-2ECC71?style=flat-square">
 </div>
 
----
+```javascript
+// My About
 
-## About Me
+const developer = {
+    name: "RESURECT63",
+    role: "Project Manager",
+    position: "Full Stack Developer",
+    specialty: "Minecraft Developer",
 
-I'm a Project Manager and Full Stack Developer focused on software development, Minecraft-related projects, and building practical digital solutions.
+    about: `
+        Building digital experiences,
+        custom applications and powerful tools.
+        Turning ideas into real products.
+    `,
 
-I enjoy turning ideas into real products with an emphasis on performance, quality, and clean development.
+    projects: {
+        MINEDEX: "https://github.com/resurect63/minedex",
+        StaffOS: "https://github.com/resurect63/StaffOS",
+        ImperialLauncher: "https://github.com/resurect63/Imperial-Launcher",
+        AstaraAC: "https://github.com/resurect63/AstaraAC-Website",
+        NodeDrop: "https://github.com/resurect63/NodeDrop"
+    },
 
-## Projects
+    interests: [
+        "Software Development",
+        "Project Management",
+        "Minecraft Development",
+        "Building Digital Solutions"
+    ],
 
-- **[MINEDEX](https://github.com/resurect63/minedex)** — Minecraft Java server directory.
-- **[StaffOS](https://github.com/resurect63/StaffOS)** — Staff management platform.
-- **[Imperial Launcher](https://github.com/resurect63/Imperial-Launcher)** — Custom Minecraft Java launcher.
-- **[AstaraAC](https://github.com/resurect63/AstaraAC-Website)** — Anti-cheat project.
-- **[NodeDrop](https://github.com/resurect63/NodeDrop)** — File sharing platform.
+    philosophy: "Designed with passion. Built with purpose."
+};
 
----
+class Developer {
+    constructor(profile) {
+        this.profile = profile;
+        this.status = "Always Building";
+    }
 
-<div align="center">
+    getProfile() {
+        return this.profile;
+    }
+}
 
-  <img src="https://komarev.com/ghpvc/?username=resurect63&style=for-the-badge&color=633B83&label=PROFILE+VIEWS">
+const profile = new Developer(developer);
 
-  <br><br>
-
-  <img src="https://img.shields.io/badge/PROJECT%20MANAGER-E52B48?style=for-the-badge&labelColor=633B83">
-  <img src="https://img.shields.io/badge/FULL%20STACK%20DEVELOPER-39C9D8?style=for-the-badge&labelColor=D83E9D">
-
-</div>
+console.log("Welcome to my GitHub!");
+console.log(profile.getProfile());
+```
